@@ -1,0 +1,19 @@
+# Environment variables (Secrets)
+.env
+.env.local
+.env.development
+.env.production
+.env.staging
+
+# Dependencies (Huge folders)
+node_modules/
+dist/
+build/
+
+
+
+
+
+
+
+
